@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090e15">
+<title>HKU Musics · 音乐作品馆</title>
+<meta name="description" content="聆听《明我以德》英文合唱与 One Last Round 的不同演绎，跟随双语歌词，切换声部，阅读简谱。独立音乐作品集。">
+<meta property="og:title" content="HKU Musics · 音乐作品馆">
+<meta property="og:description" content="从香港大学百周年纪念歌曲《明我以德》，到游戏片尾曲《再走一圈》。">
+<meta property="og:image" content="https://onezion12344.github.io/hku-music-room/art/campus.webp">
+<link rel="icon" href="art/mark.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="art/campus.webp">
+<link rel="preload" as="font" type="font/ttf" crossorigin href="art/ink.ttf">
+<link rel="stylesheet" href="screen.css">
+<script defer src="catalog.js"></script>
+<script defer src="player.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="#home" aria-label="HKU Musics 首页"><img src="art/mark.svg" alt=""><span>HKU Musics</span></a>
+<nav aria-label="主导航"><a href="#home">首页</a><a href="#tracks">全部曲目</a><a href="#studio">对比试听</a><a href="#scores">乐谱</a></nav>
+<div class="quick">
+<form id="find" role="search"><button type="button" aria-label="搜索曲目" data-act="search" data-ic="search"></button><input type="search" id="search" autocomplete="off" placeholder="搜索曲目、版本" aria-label="搜索曲目和版本"></form>
+<span class="divider"></span><a href="#likes" id="likes" title="我的收藏" aria-label="我的收藏"><span data-ic="heart"></span><span class="likeLabel">收藏</span></a>
+</div></div></header>
+<main id="view"></main>
+<footer class="wrap"><span>HKU Musics　·　独立音乐作品集</span><button data-act="about">制作与署名</button></footer>
+<div id="shade" hidden></div>
+<aside id="drawer" aria-label="播放详情" hidden>
+<div class="drawerTop"><h2 id="panelName">同步歌词</h2><button data-act="close" data-ic="close" aria-label="关闭"></button></div>
+<div id="panel"></div>
+</aside>
+<div id="toast" role="status"></div>
+<section id="deck" aria-label="音乐播放器">
+<div class="dock wrap">
+<div class="now"><button data-act="lyrics" class="nowInfo" title="打开播放详情"><img id="thumb" src="art/0.webp" alt=""><span><b id="playingName"></b><small id="version"></small></span></button><button id="love" aria-label="收藏当前曲目" data-act="like" data-ic="heart"></button></div>
+<div class="transport">
+<div class="buttons"><button data-act="shuffle" aria-label="随机播放" title="随机播放" data-ic="shuffle"></button><button data-act="prev" data-ic="prev" aria-label="上一首" title="上一首"></button><button id="play" data-act="play" data-ic="play" aria-label="播放"></button><button data-act="next" data-ic="next" aria-label="下一首" title="下一首"></button><button data-act="repeat" aria-label="循环模式" title="列表播放" data-ic="repeat"></button></div>
+<div class="timeline"><time id="elapsed">00:00</time><input type="range" min="0" max="227" step=".01" value="0" id="seek" aria-label="播放进度"><time id="total">03:47</time></div>
+</div>
+<div class="utils"><button data-act="lyrics" class="lyricsButton" aria-label="歌词与详情" title="歌词与详情">词</button><button data-act="mute" data-ic="sound" title="静音" aria-label="静音"></button><input type="range" min="0" max="1" step=".01" id="volume" value=".8" aria-label="音量"><span class="divider"></span><button data-act="queue" data-ic="queue" title="播放队列" aria-label="播放队列"></button></div>
+</div>
+</section>
+<audio id="audio" preload="metadata"></audio>
+<noscript>请启用 JavaScript 使用播放器，或直接<a href="audio/virtue.mp3">收听《明我以德》英文版</a>。</noscript>
+</body></html>
