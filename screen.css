@@ -248,3 +248,7 @@ input#seek::-webkit-slider-runnable-track{height:3px}input#seek::-webkit-slider-
 @media(max-width:740px) and (min-width:500px){.heroArt{background-position:right top}.shelf{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:490px){.collection{padding-top:0}.hero{height:clamp(337px,43.8svh,421px)}.heroInside{padding-bottom:28px}.pager{bottom:33px}.lyrics{padding-top:8px}.record{overflow:hidden}.record span{overflow:hidden}}
 @media(max-width:353px){.pager{bottom:79px}}
+
+/* Piano room link */
+@media(min-width:741px) and (max-width:1160px){nav{gap:clamp(15px,2vw,23px)}.top{gap:clamp(20px,3vw,36px)}}
+@media(max-width:370px){nav{gap:6px;font-size:13px}}
